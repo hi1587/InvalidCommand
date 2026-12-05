@@ -22,25 +22,20 @@ public final class InvalidCommand extends JavaPlugin implements Listener {
         getLogger().info("InvalidCommand has been enabled!");
     }
 
-    // Display the message when a command genuinely does not exist.
     @EventHandler
     public void onUnknownCommand(UnknownCommandEvent event) {
         if (!(event.getSender() instanceof Player player)) {
             return;
         }
 
-        // Hide the default unknown-command message.
         event.message(null);
 
         showError(player);
     }
 
-    // Send the error to chat and the action bar, and play the sound.
     private void showError(Player player) {
-        // Message above the hotbar.
         player.sendActionBar(ERROR_MESSAGE);
 
-        // Message in chat.
         player.sendMessage(ERROR_MESSAGE);
 
         player.playSound(
