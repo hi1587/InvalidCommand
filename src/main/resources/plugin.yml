@@ -1,0 +1,6 @@
+
+name: InvalidCommand
+version: 1.0.0
+main: me.darboy.invalidcommand.InvalidCommand
+api-version: '26.2'
+description: Custom plugin made by Darboy :D
