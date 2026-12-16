@@ -1,10 +1,11 @@
 # InvalidCommand
 
-random minecraft paper 26.2 plugin that i made
+random minecraft paper 1.21 - 26.4 plugin that i made
 
-Features:
-red text that says: "This command does not exist" in the action bar and in chat (client) like in [DonutSMP](https://donutsmp.net)
-basically it
+## Features
+- Red text in Action bar that says: "This command does not exist" when a command that doesn't exist or was sent wrong
+- Red text in Chat that also says: "This command does not exist" when a command that doesn't exist or was sent wrong like in DonutSMP
+- Red text that says in Chat/Action bar: "This command requires 1 or more arguments"
 
 # How to build from source
 to compile, you need [maven](https://maven.apache.org/download.cgi)
