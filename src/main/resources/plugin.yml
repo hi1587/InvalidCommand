@@ -1,6 +1,19 @@
-
 name: InvalidCommand
-version: 1.0.0
+version: '1.0.1'
 main: me.darboy.invalidcommand.InvalidCommand
-api-version: '26.2'
-description: Custom plugin made by Darboy :D
+api-version: '26.1'
+description: replaces the old unknown command or the command was sent wrong with This command does not exist
+authors:
+  - Darboy
+website: https://github.com/hi1587/InvalidCommand
+folia-supported: true
+commands:
+  invalidcommand:
+    description: use this to turn stuff in config on/off
+    usage: /invalidcommand <reload|set>
+    permission: ic.admin
+    aliases: [ic, invalidc]
+permissions:
+  ic.admin:
+    description: allows you to use the command /invalidcommand
+    default: op
