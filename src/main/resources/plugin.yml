@@ -1,7 +1,7 @@
 name: InvalidCommand
 version: '1.0.1'
 main: me.darboy.invalidcommand.InvalidCommand
-api-version: '26.1'
+api-version: '1.21'
 description: replaces the old unknown command or the command was sent wrong with This command does not exist
 authors:
   - Darboy
