@@ -33,6 +33,11 @@ public final class InvalidCommand extends JavaPlugin implements Listener, TabExe
     public void onEnable() {
         saveDefaultConfig();
         getServer().getPluginManager().registerEvents(this, this);
+        if (getCommand("invalidcommand") == null) {
+            getLogger().severe("Command 'invalidcommand' is missing from plugin.yml!");
+            getServer().getPluginManager().disablePlugin(this);
+            return;
+        }
         getCommand("invalidcommand").setExecutor(this);
         getLogger().info("InvalidCommand has been enabled!");
     }
@@ -96,6 +101,12 @@ public final class InvalidCommand extends JavaPlugin implements Listener, TabExe
                     return true;
                 }
                 String key = args[1].toLowerCase(Locale.ROOT);
+                if (!args[2].equalsIgnoreCase("true") &&
+                        !args[2].equalsIgnoreCase("false")) {
+                    sender.sendMessage("Value must be true or false.");
+                    return true;
+                }
+
                 boolean value = Boolean.parseBoolean(args[2]);
 
                 switch (key) {
